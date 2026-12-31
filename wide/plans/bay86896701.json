@@ -1,0 +1,163 @@
+{
+  "seed": 86896701,
+  "frames": 420,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "view": "line",
+  "hand": 1,
+  "camera": [
+    -5.0578936082986905,
+    -1.0059350462030872,
+    1.5556016926499632
+  ],
+  "focus": [
+    -0.05320634850666921,
+    -0.22176782295836872,
+    1.19
+  ],
+  "lens": 23.25266030412487,
+  "player": [
+    {
+      "actor": "player",
+      "kind": "air",
+      "plane": 74,
+      "impact": null,
+      "address": 37,
+      "takeaway": 46,
+      "top": 66,
+      "finish": 96,
+      "hold": 23,
+      "amplitude": 0.991,
+      "lift": 0.13609182690816207,
+      "speed": 39.991785742448315,
+      "launch": 0.26763174617228164,
+      "azimuth": 0.0349353441324627,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.698852491114771,
+      "feed_duration": 0.3922222659170766
+    },
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 199,
+      "impact": 199,
+      "address": 163,
+      "takeaway": 172,
+      "top": 191,
+      "finish": 228,
+      "hold": 16,
+      "amplitude": 0.944,
+      "lift": 0,
+      "speed": 63.6004746874864,
+      "launch": 0.26013685783198864,
+      "azimuth": -0.07514907237092208,
+      "quiet": true,
+      "scuff": false,
+      "feed_at": 1.5200003158871374,
+      "feed_duration": 0.4413037157550218
+    },
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 321,
+      "impact": 321,
+      "address": 273,
+      "takeaway": 281,
+      "top": 311,
+      "finish": 344,
+      "hold": 17,
+      "amplitude": 0.99,
+      "lift": 0,
+      "speed": 38.41879579228639,
+      "launch": 0.19244302846608283,
+      "azimuth": 0.03480066371135704,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.4051368837021205,
+      "feed_duration": 0.42276204030989273
+    }
+  ],
+  "neighbor": [
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 76,
+      "impact": 76,
+      "address": 32,
+      "takeaway": 40,
+      "top": 67,
+      "finish": 95,
+      "hold": 14,
+      "amplitude": 0.883,
+      "lift": 0,
+      "speed": 53.33552996457256,
+      "launch": 0.2547171883567668,
+      "azimuth": -0.07472790268922114,
+      "quiet": true,
+      "scuff": false,
+      "feed_at": 1.8067410454746082,
+      "feed_duration": 0.5102679993111294
+    },
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 240,
+      "impact": 240,
+      "address": 192,
+      "takeaway": 196,
+      "top": 227,
+      "finish": 272,
+      "hold": 21,
+      "amplitude": 0.786,
+      "lift": 0,
+      "speed": 52.00783886018324,
+      "launch": 0.2961125526363625,
+      "azimuth": -0.016858160970365216,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.9883662809613036,
+      "feed_duration": 0.4019205953340692
+    }
+  ],
+  "bay": [
+    2.5598255699026007,
+    2.8869554585862685,
+    0
+  ],
+  "walks": [
+    {
+      "center": 204,
+      "speed": 1.4196619176775367,
+      "depth": 0.5729229548140357,
+      "offset": 0.28,
+      "phase": 3.9398205831206727
+    },
+    {
+      "center": 73,
+      "speed": -1.2878128954368586,
+      "depth": 0.598486967066437,
+      "offset": 0.54,
+      "phase": 4.244761811326229
+    }
+  ],
+  "ambient": [
+    78,
+    402,
+    151,
+    72,
+    32
+  ],
+  "playerScale": 0.9895317715704034,
+  "neighborScale": 0.9482756112096349,
+  "sky": "99d3ef",
+  "wardrobe": 1,
+  "ball": "fcf9ec",
+  "tap_noise": [
+    0.021958950126441223,
+    1.055429261263379
+  ],
+  "noise": 0.0056833782070517215,
+  "crf": 22
+}

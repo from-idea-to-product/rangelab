@@ -1,0 +1,11 @@
+{
+  "fps":30,
+  "matching":"one-to-one, inclusive +/-15 frames",
+  "primary_groups":["golf/face","golf/line","golf/other","legacy/base","legacy/drift","hd/base","hd/drift"],
+  "selection":"Maximize the minimum event F1, then minimum usable F1, fewer false alarms in zero-target sessions, macro event F1, macro usable F1, macro tight recall, fewer program nodes. No test results for selection.",
+  "usable":"Cover the labeled address to finish interval, include one target impact only, no more than 90 extra frames",
+  "stress":"Each Blender video gets a paired camera drift and roll transform scaled to its input, with independent seeds by split. The two views are never counted as distinct recordings.",
+  "guards":"Report precision, recall, F1, within 2 frames, usable recall, zero-target false positives and overlap with air swings, adjacent shots and occlusions. Flag any zero-target false alarm in the final policy.",
+  "baseline":"V1 full-frame motion and V3 B7 departure on the same observation pipeline as all new policies",
+  "test":"Prior GolfDB and 360p regression splits. Six previously unseen 1080p sessions. No test result until code freeze."
+}

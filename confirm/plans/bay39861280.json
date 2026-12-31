@@ -1,0 +1,183 @@
+{
+  "seed": 39861280,
+  "frames": 390,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "view": "face",
+  "hand": 1,
+  "camera": [
+    0.19497963783289518,
+    -4.492966518360258,
+    1.41861983862626
+  ],
+  "focus": [
+    0.28643798980826063,
+    -0.42893265984866547,
+    1.16
+  ],
+  "lens": 21.824932778243852,
+  "player": [
+    {
+      "actor": "player",
+      "kind": "air",
+      "plane": 83,
+      "impact": null,
+      "address": 39,
+      "takeaway": 42,
+      "top": 73,
+      "finish": 107,
+      "hold": 11,
+      "amplitude": 0.946,
+      "lift": 0.0834844739236595,
+      "speed": 39.67996482302162,
+      "launch": 0.2820187102104026,
+      "azimuth": 0.07698892848054358,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.7356964246270623,
+      "feed_duration": 0.4843121926925947
+    },
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 209,
+      "impact": 209,
+      "address": 179,
+      "takeaway": 183,
+      "top": 203,
+      "finish": 239,
+      "hold": 19,
+      "amplitude": 0.774,
+      "lift": 0,
+      "speed": 57.083262295829485,
+      "launch": 0.3270743472074672,
+      "azimuth": 0.03594197014554548,
+      "quiet": true,
+      "scuff": false,
+      "feed_at": 2.193340496731634,
+      "feed_duration": 0.6764629589184517
+    },
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 331,
+      "impact": 331,
+      "address": 284,
+      "takeaway": 290,
+      "top": 320,
+      "finish": 363,
+      "hold": 18,
+      "amplitude": 0.939,
+      "lift": 0,
+      "speed": 65.21660887695519,
+      "launch": 0.3313875559767532,
+      "azimuth": 0.08318916255895777,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.6295542765473674,
+      "feed_duration": 0.6836947446916146
+    }
+  ],
+  "neighbor": [
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 83,
+      "impact": 83,
+      "address": 40,
+      "takeaway": 46,
+      "top": 72,
+      "finish": 111,
+      "hold": 18,
+      "amplitude": 0.994,
+      "lift": 0,
+      "speed": 58.17728417011085,
+      "launch": 0.19997691891803013,
+      "azimuth": -0.03505764113173344,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.4685258012203397,
+      "feed_duration": 0.5828449638730733
+    },
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 227,
+      "impact": 227,
+      "address": 184,
+      "takeaway": 189,
+      "top": 217,
+      "finish": 257,
+      "hold": 11,
+      "amplitude": 0.935,
+      "lift": 0,
+      "speed": 57.08414940793014,
+      "launch": 0.21637651238972677,
+      "azimuth": 0.06271392854909948,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.4365002119883714,
+      "feed_duration": 0.6116188147559687
+    },
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 353,
+      "impact": 353,
+      "address": 308,
+      "takeaway": 311,
+      "top": 341,
+      "finish": 377,
+      "hold": 22,
+      "amplitude": 0.893,
+      "lift": 0,
+      "speed": 65.6537199727396,
+      "launch": 0.324443612139118,
+      "azimuth": -0.018690015850726743,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.2682602464839687,
+      "feed_duration": 0.695262160924659
+    }
+  ],
+  "bay": [
+    2.4369996291715568,
+    2.789558765077087,
+    0
+  ],
+  "walks": [
+    {
+      "center": 329,
+      "speed": 1.7638254776417535,
+      "depth": 0.5404783080992857,
+      "offset": 0.28,
+      "phase": 5.3666874148179025
+    },
+    {
+      "center": 85,
+      "speed": -1.7401597715528991,
+      "depth": 0.6914077078023928,
+      "offset": 0.54,
+      "phase": 2.5028136160256915
+    }
+  ],
+  "ambient": [
+    272,
+    125,
+    228,
+    28,
+    82
+  ],
+  "playerScale": 0.9577023011576192,
+  "neighborScale": 1.0284340319552139,
+  "sky": "a5dcef",
+  "wardrobe": 2,
+  "ball": "f5ff87",
+  "tap_noise": [
+    5.608884859522714,
+    1.6295009051200608
+  ],
+  "noise": 0.009574010814831908,
+  "crf": 22
+}

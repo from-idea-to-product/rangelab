@@ -1,0 +1,109 @@
+{
+  "version": "C",
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "20.000000",
+    "nb_frames": "600"
+  },
+  "slow_factor": 1,
+  "analysis_hz": 30.0,
+  "analysis_frames": 600,
+  "resampled": false,
+  "decoded_size": [
+    1920,
+    1080
+  ],
+  "native_patch": 96,
+  "selected_track": 1,
+  "warnings": [],
+  "cuts": [
+    {
+      "id": 1,
+      "frame": 192,
+      "impact_s": 6.4,
+      "start": 129,
+      "end_exclusive": 241,
+      "start_s": 4.3,
+      "end_s": 8.033333333333333,
+      "chosen_signal": "occupancy",
+      "tee_sensor_px": [
+        1127.833251953125,
+        824.5
+      ],
+      "evidence": {
+        "before": 8.0,
+        "after": 2.55556,
+        "contrast": 56.62222,
+        "attack": 8.99053,
+        "repeated": 1,
+        "local": 9.34431
+      },
+      "file": "swing-001.mp4"
+    },
+    {
+      "id": 2,
+      "frame": 325,
+      "impact_s": 10.833333333333334,
+      "start": 262,
+      "end_exclusive": 374,
+      "start_s": 8.733333333333333,
+      "end_s": 12.466666666666667,
+      "chosen_signal": "tee",
+      "tee_sensor_px": [
+        1127.833251953125,
+        824.5
+      ],
+      "evidence": {
+        "confirmed": 1.0,
+        "clarity": 0.01788,
+        "swing": 0.10947,
+        "shape": 0.49687,
+        "prominence": 0.12346,
+        "drop": 5.74889,
+        "native": 5.06963,
+        "attack": 27.88332,
+        "focus": 0.0046,
+        "fade": 5.77778,
+        "local": 4.32602,
+        "contrast": 184.95556,
+        "body_peak": 0.10947,
+        "detail": 5.74889
+      },
+      "file": "swing-002.mp4"
+    },
+    {
+      "id": 3,
+      "frame": 458,
+      "impact_s": 15.266666666666667,
+      "start": 395,
+      "end_exclusive": 507,
+      "start_s": 13.166666666666666,
+      "end_s": 16.9,
+      "chosen_signal": "tee",
+      "tee_sensor_px": [
+        1127.833251953125,
+        824.5
+      ],
+      "evidence": {
+        "confirmed": 1.0,
+        "clarity": -0.04841,
+        "swing": 0.0,
+        "shape": 0.43956,
+        "prominence": 0.06267,
+        "drop": 5.45945,
+        "native": 4.70085,
+        "attack": 8.82382,
+        "focus": 0.0046,
+        "fade": 5.55556,
+        "local": 3.89472,
+        "contrast": 130.16667,
+        "body_peak": 0.05966,
+        "detail": 0.0
+      },
+      "file": "swing-003.mp4"
+    }
+  ]
+}

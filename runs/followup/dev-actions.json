@@ -1,0 +1,1332 @@
+{
+  "golf/face/10": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/100": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1003": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1007": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1009": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1022": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1024": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1026": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1036": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1038": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1039": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1050": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1051": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1052": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1053": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1054": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1055": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/106": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1063": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1065": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1066": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1073": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1075": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1088": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1090": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1092": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1100": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1101": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1102": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1103": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1104": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1107": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1153": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1154": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1168": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1170": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/1197": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/12": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1203": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1205": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1211": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1215": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/122": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1221": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1225": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1227": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1228": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1229": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1235": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1237": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/line/124": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1243": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1255": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1256": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1264": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/1268": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/1293": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1297": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1301": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/face/1303": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1311": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1327": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1331": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1350": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1362": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1378": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1384": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/1385": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1392": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/1394": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/other/144": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/146": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/148": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/152": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/168": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/169": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/176": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/178": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/185": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/187": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/188": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/189": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/190": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/2": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/200": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/201": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/21": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/214": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/223": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/224": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/face/229": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/23": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/235": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/248": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/250": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/254": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/269": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/27": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/289": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/290": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/293": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/304": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/308": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/face/310": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/face/336": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/337": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/338": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/339": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/340": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/341": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/342": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/347": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/35": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/353": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/361": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/363": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/365": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/366": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/37": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/374": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/375": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/394": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/396": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/398": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/406": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/41": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/414": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/418": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/face/42": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/422": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/423": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/43": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/454": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/face/456": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/458": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/other/460": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/462": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/47": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/470": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/486": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/487": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/516": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/517": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/518": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/519": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/520": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/521": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/526": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/527": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/53": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/530": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/536": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/538": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/540": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/542": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/543": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/544": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/545": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/other/555": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/568": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/576": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/582": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/59": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/592": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/6": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/600": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/602": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/612": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/614": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/620": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/621": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/628": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/632": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/633": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/638": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/640": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/646": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/658": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/664": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/other/670": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/674": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/676": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/68": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/686": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/687": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/689": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/695": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/696": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/705": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/707": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/line/719": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/727": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/729": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/735": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/749": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/751": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/755": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/756": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/759": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/76": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/line/760": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/791": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/other/793": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/8": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/814": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/816": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/818": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/824": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/830": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/face/84": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/847": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/849": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/851": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/853": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/863": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/869": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/other/879": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/880": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/883": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/885": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/891": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/899": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/901": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/915": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/919": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/line/923": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/927": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/928": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/941": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/943": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/949": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/951": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/952": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/955": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/956": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/959": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/96": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/963": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/face/971": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/973": {
+    "index": 0,
+    "candidates": 2,
+    "vetoed": []
+  },
+  "golf/face/975": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/981": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/other/983": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/line/987": {
+    "index": 0,
+    "candidates": 3,
+    "vetoed": []
+  },
+  "golf/other/993": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "golf/line/999": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "hd/base/bay4628175": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "hd/base/bay6203941": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "hd/drift/bay4628175": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "hd/drift/bay6203941": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay00559": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay00707": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay00827": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay01582": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay02391": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay04213": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay09036": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/base/bay13455": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay00559": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay00707": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay00827": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay01582": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay02391": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay04213": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay09036": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "legacy/drift/bay13455": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  }
+}

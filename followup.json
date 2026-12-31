@@ -1,0 +1,9 @@
+{
+  "status": "A second study after finding wide angle and shadowing failures on the prior splits. The earlier test scores become regression results for this revision.",
+  "new_split": "wide/split.json",
+  "comparisons": ["locked initial hybrid", "follow-up detector"],
+  "inputs": ["unaltered", "scaled drift plus roll", "muted unaltered"],
+  "primary": "Minimum F1 across base and drift on new wide recordings. Report muted results separately. Use same event assignment and crop definitions.",
+  "priorities": "Prevent extra detections in empty sessions. Preserve the seven-group dev minimum. Inspect errors with prior HD and legacy stress sets for diagnostics. Do not select on the new data.",
+  "extra_phone": "Single public HEVC phone sample. Record rotation and slow playback separately. Excluded from all seven groups and from optimization."
+}

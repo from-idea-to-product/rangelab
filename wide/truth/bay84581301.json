@@ -1,0 +1,235 @@
+{
+  "seed": 84581301,
+  "frames": 420,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "view": "face",
+  "hand": 1,
+  "camera": [
+    0.09519363580763418,
+    -4.567340796340525,
+    1.2208479333404292
+  ],
+  "focus": [
+    0.18962481646819684,
+    -0.45170702186874523,
+    1.16
+  ],
+  "lens": 21.04765570064683,
+  "player": [
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 92,
+      "impact": 92,
+      "address": 41,
+      "takeaway": 46,
+      "top": 79,
+      "finish": 123,
+      "hold": 10,
+      "amplitude": 0.836,
+      "lift": 0,
+      "speed": 14.971063650584902,
+      "launch": 0.28798323417513133,
+      "azimuth": 0.010710010175022794,
+      "quiet": true,
+      "scuff": false,
+      "feed_at": 1.652647935951535,
+      "feed_duration": 0.6767389290514831,
+      "gap_m": -7e-05,
+      "club_speed": 11.836,
+      "walker_occludes_player": [],
+      "peak_occlusion_7f": 0,
+      "times_s": {
+        "address": 1.366667,
+        "takeaway": 1.533333,
+        "top": 2.633333,
+        "plane": 3.066667,
+        "impact": 3.066667,
+        "finish": 4.1
+      }
+    },
+    {
+      "actor": "player",
+      "kind": "air",
+      "plane": 226,
+      "impact": null,
+      "address": 175,
+      "takeaway": 184,
+      "top": 215,
+      "finish": 258,
+      "hold": 21,
+      "amplitude": 0.999,
+      "lift": 0.10311834530762135,
+      "speed": 60.36334279178754,
+      "launch": 0.273860456719657,
+      "azimuth": 0.061076223702983726,
+      "quiet": false,
+      "scuff": true,
+      "feed_at": 1.4227018015564865,
+      "feed_duration": 0.5067618173101598,
+      "gap_m": 0.079315,
+      "walker_occludes_player": [
+        "tee",
+        "grip",
+        "chest"
+      ],
+      "peak_occlusion_7f": 3,
+      "times_s": {
+        "address": 5.833333,
+        "takeaway": 6.133333,
+        "top": 7.166667,
+        "plane": 7.533333,
+        "impact": null,
+        "finish": 8.6
+      }
+    },
+    {
+      "actor": "player",
+      "kind": "strike",
+      "plane": 350,
+      "impact": 350,
+      "address": 301,
+      "takeaway": 309,
+      "top": 341,
+      "finish": 376,
+      "hold": 11,
+      "amplitude": 0.762,
+      "lift": 0,
+      "speed": 18.195361566208945,
+      "launch": 0.20036215111878605,
+      "azimuth": -0.06484142773398764,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.8937046863328484,
+      "feed_duration": 0.5685392514610642,
+      "gap_m": -7e-05,
+      "club_speed": 14.129,
+      "walker_occludes_player": [
+        "grip",
+        "chest"
+      ],
+      "peak_occlusion_7f": 3,
+      "times_s": {
+        "address": 10.033333,
+        "takeaway": 10.3,
+        "top": 11.366667,
+        "plane": 11.666667,
+        "impact": 11.666667,
+        "finish": 12.533333
+      }
+    }
+  ],
+  "neighbor": [
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 225,
+      "impact": 225,
+      "address": 181,
+      "takeaway": 188,
+      "top": 214,
+      "finish": 244,
+      "hold": 16,
+      "amplitude": 0.784,
+      "lift": 0,
+      "speed": 19.483199586579882,
+      "launch": 0.25795520887963014,
+      "azimuth": -0.013841430449057487,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.510528528236386,
+      "feed_duration": 0.5042167821747366,
+      "gap_m": -6.5e-05,
+      "club_speed": 15.004,
+      "walker_occludes_player": [
+        "tee"
+      ],
+      "peak_occlusion_7f": 3,
+      "times_s": {
+        "address": 6.033333,
+        "takeaway": 6.266667,
+        "top": 7.133333,
+        "plane": 7.5,
+        "impact": 7.5,
+        "finish": 8.133333
+      }
+    },
+    {
+      "actor": "neighbor",
+      "kind": "strike",
+      "plane": 359,
+      "impact": 359,
+      "address": 315,
+      "takeaway": 321,
+      "top": 346,
+      "finish": 383,
+      "hold": 21,
+      "amplitude": 0.855,
+      "lift": 0,
+      "speed": 17.747024237261524,
+      "launch": 0.2922954727105933,
+      "azimuth": 0.05407640628848552,
+      "quiet": false,
+      "scuff": false,
+      "feed_at": 1.6485403060228276,
+      "feed_duration": 0.4705916217681329,
+      "gap_m": -6.5e-05,
+      "club_speed": 13.462,
+      "walker_occludes_player": [],
+      "peak_occlusion_7f": 1,
+      "times_s": {
+        "address": 10.5,
+        "takeaway": 10.7,
+        "top": 11.533333,
+        "plane": 11.966667,
+        "impact": 11.966667,
+        "finish": 12.766667
+      }
+    }
+  ],
+  "bay": [
+    2.537525133433049,
+    2.9237194820167147,
+    0
+  ],
+  "walks": [
+    {
+      "center": 348,
+      "speed": 1.4375037620359619,
+      "depth": 0.5711899475704288,
+      "offset": 0.08,
+      "phase": 5.443372239253898
+    },
+    {
+      "center": 229,
+      "speed": -1.352385288104562,
+      "depth": 0.6152915439432117,
+      "offset": 0.08,
+      "phase": 2.939410041886457
+    }
+  ],
+  "ambient": [
+    112,
+    334,
+    327,
+    228,
+    308
+  ],
+  "playerScale": 0.9817688119413016,
+  "neighborScale": 0.9626192957875271,
+  "sky": "99d3ef",
+  "wardrobe": 0,
+  "ball": "fcf9ec",
+  "tap_noise": [
+    4.277200405642279,
+    4.520948734036157
+  ],
+  "noise": 0.012575664788252575,
+  "crf": 18,
+  "tee_px": [
+    904.181,
+    893.029
+  ]
+}

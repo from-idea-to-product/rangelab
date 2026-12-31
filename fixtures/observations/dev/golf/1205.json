@@ -1,0 +1,26 @@
+{
+  "frames": 338,
+  "width": 160,
+  "height": 160,
+  "center": [
+    426,
+    306
+  ],
+  "detail_side": 32,
+  "original_choice": [
+    426,
+    306
+  ],
+  "alternatives": [
+    [
+      [
+        426,
+        306
+      ],
+      0.0043171183206140995,
+      0.002047156091071331
+    ]
+  ],
+  "median_tracks": 87.0,
+  "lost": 0
+}

@@ -1,0 +1,44 @@
+[
+  [
+    "swing",
+    {
+      "swing": 0.22,
+      "shape": 0.7
+    }
+  ],
+  [
+    "swing",
+    {
+      "swing": 0.22,
+      "native": 8.0
+    }
+  ],
+  [
+    "tee",
+    {
+      "drop": 4.0,
+      "attack": 1.25
+    }
+  ],
+  [
+    "native",
+    {
+      "native": 6.0,
+      "attack": 8.0,
+      "body_peak": 0.1
+    }
+  ],
+  [
+    "swing",
+    {
+      "swing": 0.28
+    }
+  ],
+  [
+    "swing",
+    {
+      "swing": 0.12,
+      "shape": 0.74
+    }
+  ]
+]

@@ -1,0 +1,6 @@
+{
+ "scope":"One final confirmation on four fresh Blender scenes. 1080p, 30 fps, three rehearsals or swings per recording. Previous splits and phone example are diagnostics now.",
+ "objective":"Compare frozen B and C on paired clean, input drift, and clean muted recordings. Report the worst of those three F1 values, plus all false detections and timing.",
+ "rule":"No new tuning or additional confirmation cohort after this test. Keep all results even on failure. Use unchanged matching, cut policy and evaluation.",
+ "review":"The optional manual-review candidates are excluded from every automatic score."
+}

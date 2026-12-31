@@ -1,0 +1,10 @@
+{
+  "automatic": 0,
+  "manual_review_only": 3,
+  "warnings": [
+    "No reliable tee. Motion-only suggestions may include rehearsals.",
+    "No audio evidence. Weak shots may be missed.",
+    "No automatic clips. Consider review.py on a fixed-camera recording."
+  ],
+  "raw_review_candidates": 10
+}

@@ -1,0 +1,42 @@
+{
+  "wide/base/bay86896701": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/drift/bay86896701": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/base/bay79142659": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/drift/bay79142659": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/base/bay84581301": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/drift/bay84581301": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/base/bay89330297": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  },
+  "wide/drift/bay89330297": {
+    "index": 0,
+    "candidates": 1,
+    "vetoed": []
+  }
+}

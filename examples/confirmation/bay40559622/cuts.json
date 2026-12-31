@@ -1,0 +1,25 @@
+{
+  "version": "C",
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "13.000000",
+    "nb_frames": "390"
+  },
+  "slow_factor": 1,
+  "analysis_hz": 30.0,
+  "analysis_frames": 390,
+  "resampled": false,
+  "decoded_size": [
+    1920,
+    1080
+  ],
+  "native_patch": 96,
+  "selected_track": 0,
+  "warnings": [
+    "No automatic clips. Consider review.py on a fixed-camera recording."
+  ],
+  "cuts": []
+}

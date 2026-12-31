@@ -1,0 +1,90 @@
+[
+  {
+    "round": 1,
+    "trials": 1,
+    "best_trial": "p0001",
+    "trial_min": 0.731707,
+    "trial_worst": "legacy/base",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": true,
+    "reason": "Union of motion and departure candidates"
+  },
+  {
+    "round": 2,
+    "trials": 1,
+    "best_trial": "p0002",
+    "trial_min": 0.140845,
+    "trial_worst": "golf/face",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": false,
+    "reason": "Require a local departure AND a compatible body peak"
+  },
+  {
+    "round": 3,
+    "trials": 1,
+    "best_trial": "p0003",
+    "trial_min": 0.781818,
+    "trial_worst": "golf/face",
+    "winner": "p0003",
+    "incumbent_min": 0.781818,
+    "improvement": true,
+    "reason": "Trust a strong body peak, or require an attack with local departure"
+  },
+  {
+    "round": 4,
+    "trials": 1,
+    "best_trial": "p0004",
+    "trial_min": 0.942675,
+    "trial_worst": "golf/other",
+    "winner": "p0004",
+    "incumbent_min": 0.942675,
+    "improvement": true,
+    "reason": "Recover visually coherent weak swings and small bright objects, with timing from an acoustic attack"
+  },
+  {
+    "round": 5,
+    "trials": 215,
+    "best_trial": "p0112",
+    "trial_min": 0.955975,
+    "trial_worst": "golf/other",
+    "winner": "p0112",
+    "incumbent_min": 0.955975,
+    "improvement": true,
+    "reason": "new swing rescue rule via native"
+  },
+  {
+    "round": 6,
+    "trials": 83,
+    "best_trial": "p0233",
+    "trial_min": 0.962025,
+    "trial_worst": "golf/other",
+    "winner": "p0233",
+    "incumbent_min": 0.962025,
+    "improvement": true,
+    "reason": "delete clause"
+  },
+  {
+    "round": 7,
+    "trials": 159,
+    "best_trial": "p0334",
+    "trial_min": 0.967742,
+    "trial_worst": "legacy/base",
+    "winner": "p0334",
+    "incumbent_min": 0.967742,
+    "improvement": true,
+    "reason": "new swing rescue rule via shape"
+  },
+  {
+    "round": 8,
+    "trials": 62,
+    "best_trial": "p0482",
+    "trial_min": 0.968553,
+    "trial_worst": "golf/other",
+    "winner": "p0482",
+    "incumbent_min": 0.968553,
+    "improvement": true,
+    "reason": "reject a false activation via attack"
+  }
+]

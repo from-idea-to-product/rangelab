@@ -1,0 +1,31 @@
+{
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "24.966667",
+    "nb_frames": "749",
+    "side_data_list": [
+      {
+        "rotation": -90
+      }
+    ]
+  },
+  "slow_factor": 4,
+  "analysis_hz": 7.5,
+  "analysis_frames": 187,
+  "resampled": true,
+  "decoded_size": [
+    1080,
+    1920
+  ],
+  "native_patch": 96,
+  "selected_track": 0,
+  "warnings": [
+    "Could not establish a stable tee position.",
+    "No audio evidence. Local confirmation requires repeated visual evidence."
+  ],
+  "proposals": 2,
+  "cuts": []
+}

@@ -1,0 +1,39 @@
+{
+  "manual_review_only": true,
+  "total_candidates": 10,
+  "cuts": [
+    {
+      "frame": 453,
+      "x": 622,
+      "y": 1298,
+      "score": 13.016,
+      "id": 1,
+      "impact_s": 15.1,
+      "start_s": 6.699999999999999,
+      "end_s": 21.7,
+      "file": "swing-001.mp4"
+    },
+    {
+      "frame": 329,
+      "x": 564,
+      "y": 1296,
+      "score": 8.353,
+      "id": 2,
+      "impact_s": 10.966666666666667,
+      "start_s": 2.5666666666666664,
+      "end_s": 17.566666666666666,
+      "file": "swing-002.mp4"
+    },
+    {
+      "frame": 675,
+      "x": 600,
+      "y": 928,
+      "score": 8.119,
+      "id": 3,
+      "impact_s": 22.5,
+      "start_s": 14.1,
+      "end_s": 24.966667,
+      "file": "swing-003.mp4"
+    }
+  ]
+}

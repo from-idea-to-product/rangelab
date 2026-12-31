@@ -1,0 +1,79 @@
+[
+  {
+    "round": 1,
+    "trials": 1,
+    "best_trial": "p0001",
+    "trial_min": 0.731707,
+    "trial_worst": "legacy/base",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": true,
+    "reason": "Union of motion and departure candidates"
+  },
+  {
+    "round": 2,
+    "trials": 1,
+    "best_trial": "p0002",
+    "trial_min": 0.140845,
+    "trial_worst": "golf/face",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": false,
+    "reason": "Require a local departure AND a compatible body peak"
+  },
+  {
+    "round": 3,
+    "trials": 1,
+    "best_trial": "p0003",
+    "trial_min": 0.781818,
+    "trial_worst": "golf/face",
+    "winner": "p0003",
+    "incumbent_min": 0.781818,
+    "improvement": true,
+    "reason": "Trust a strong body peak, or require an attack with local departure"
+  },
+  {
+    "round": 4,
+    "trials": 1,
+    "best_trial": "p0004",
+    "trial_min": 0.942675,
+    "trial_worst": "golf/other",
+    "winner": "p0004",
+    "incumbent_min": 0.942675,
+    "improvement": true,
+    "reason": "Recover visually coherent weak swings and small bright objects, with timing from an acoustic attack"
+  },
+  {
+    "round": 5,
+    "trials": 1,
+    "best_trial": "p0005",
+    "trial_min": 0.963351,
+    "trial_worst": "golf/line",
+    "winner": "p0005",
+    "incumbent_min": 0.963351,
+    "improvement": true,
+    "reason": "Confirm tee departures by repeatable size or attack. Accept isolated motion and weak high-shape peaks"
+  },
+  {
+    "round": 6,
+    "trials": 1,
+    "best_trial": "p0006",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0006",
+    "incumbent_min": 0.979167,
+    "improvement": true,
+    "reason": "Require a consistent series of departures or a corroborating attack"
+  },
+  {
+    "round": 7,
+    "trials": 31,
+    "best_trial": "p0012",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0006",
+    "incumbent_min": 0.979167,
+    "improvement": false,
+    "reason": "change which timing wins"
+  }
+]

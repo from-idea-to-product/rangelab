@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ryanboscobanze/GolfPosePro",
+  "revision": "9139e5e479a166c5ffb93abfc550f57856d8eddd",
+  "path": "input videos/IMG_0758.MP4",
+  "sha256": "115ef2ff8c381171fc015794fab7be6e816663265ddb0aa1c6f234f2191258fb",
+  "manual_review": "One visible strike. Ball remains at the tee in frame 452 and has departed in frame 453. Playback is slow. The assumed factor four is an explicit diagnostic from observing the downswing, not a camera measurement.",
+  "manual_contact_frames": [452,453],
+  "report_both_factors": [1,4],
+  "split": "Supplementary phone example after selection. No tuning or scoring on the main leaderboard."
+}

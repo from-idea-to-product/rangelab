@@ -1,0 +1,86 @@
+{
+  "version": "C",
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "duration": "13.000000",
+    "nb_frames": "390"
+  },
+  "slow_factor": 1,
+  "analysis_hz": 30.0,
+  "analysis_frames": 390,
+  "resampled": false,
+  "decoded_size": [
+    1920,
+    1080
+  ],
+  "native_patch": 96,
+  "selected_track": 0,
+  "warnings": [],
+  "cuts": [
+    {
+      "id": 1,
+      "frame": 209,
+      "impact_s": 6.966666666666667,
+      "start": 146,
+      "end_exclusive": 258,
+      "start_s": 4.866666666666666,
+      "end_s": 8.6,
+      "chosen_signal": "tee",
+      "tee_sensor_px": [
+        871.1666259765625,
+        921.1666259765625
+      ],
+      "evidence": {
+        "confirmed": 1.0,
+        "clarity": -0.01519,
+        "swing": 0.14344,
+        "shape": 0.62403,
+        "prominence": 0.14862,
+        "drop": 9.4824,
+        "native": 8.56798,
+        "attack": 2.5506,
+        "focus": 0.03076,
+        "fade": 10.66667,
+        "local": 4.03049,
+        "contrast": 232.04444,
+        "body_peak": 0.14344,
+        "detail": 9.4824
+      },
+      "file": "swing-001.mp4"
+    },
+    {
+      "id": 2,
+      "frame": 329,
+      "impact_s": 10.966666666666667,
+      "start": 266,
+      "end_exclusive": 378,
+      "start_s": 8.866666666666667,
+      "end_s": 12.6,
+      "chosen_signal": "native",
+      "tee_sensor_px": [
+        871.1666259765625,
+        921.1666259765625
+      ],
+      "evidence": {
+        "confirmed": 1.0,
+        "clarity": 0.06627,
+        "swing": 0.20017,
+        "shape": 0.61866,
+        "prominence": 0.20022,
+        "drop": 9.82464,
+        "native": 12.55556,
+        "attack": 19.65052,
+        "focus": 0.03076,
+        "fade": 12.55556,
+        "local": 23.50285,
+        "contrast": 232.26667,
+        "body_peak": 0.18263,
+        "detail": 9.82464
+      },
+      "file": "swing-002.mp4"
+    }
+  ]
+}

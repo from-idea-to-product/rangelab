@@ -1,0 +1,4 @@
+{"shots": 2, "size": [1920, 1080], "analysis_s": 6.825, "total_s": 8.694, "warnings": []}
+{"shots": 3, "size": [1920, 1080], "analysis_s": 6.871, "total_s": 9.56, "warnings": []}
+{"shots": 2, "size": [1920, 1080], "analysis_s": 7.33, "total_s": 9.465, "warnings": []}
+{"shots": 0, "size": [1920, 1080], "analysis_s": 7.148, "total_s": 7.15, "warnings": ["No automatic clips. Consider review.py on a fixed-camera recording."]}

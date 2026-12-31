@@ -1,0 +1,4 @@
+One-to-one matching, boundaries, zero-target, cuts and policy schema OK.
+32 distinct recordings. Ground truth matches baked contact states. {(1920, 1080): 8040, (576, 360): 15360}
+GolfDB development and test groups disjoint.
+Nine final MP4 cuts decoded. 30 fps matched the benchmark. 60 fps preserved frame rate and dimensions.

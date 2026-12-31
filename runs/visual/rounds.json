@@ -1,0 +1,134 @@
+[
+  {
+    "round": 1,
+    "trials": 1,
+    "best_trial": "p0001",
+    "trial_min": 0.731707,
+    "trial_worst": "legacy/base",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": true,
+    "reason": "Union of motion and departure candidates"
+  },
+  {
+    "round": 2,
+    "trials": 1,
+    "best_trial": "p0002",
+    "trial_min": 0.140845,
+    "trial_worst": "golf/face",
+    "winner": "p0001",
+    "incumbent_min": 0.731707,
+    "improvement": false,
+    "reason": "Require a local departure AND a compatible body peak"
+  },
+  {
+    "round": 3,
+    "trials": 1,
+    "best_trial": "p0003",
+    "trial_min": 0.781818,
+    "trial_worst": "golf/face",
+    "winner": "p0003",
+    "incumbent_min": 0.781818,
+    "improvement": true,
+    "reason": "Trust a strong body peak, or require an attack with local departure"
+  },
+  {
+    "round": 4,
+    "trials": 1,
+    "best_trial": "p0004",
+    "trial_min": 0.942675,
+    "trial_worst": "golf/other",
+    "winner": "p0004",
+    "incumbent_min": 0.942675,
+    "improvement": true,
+    "reason": "Recover visually coherent weak swings and small bright objects, with timing from an acoustic attack"
+  },
+  {
+    "round": 5,
+    "trials": 1,
+    "best_trial": "p0005",
+    "trial_min": 0.958333,
+    "trial_worst": "golf/line",
+    "winner": "p0005",
+    "incumbent_min": 0.958333,
+    "improvement": true,
+    "reason": "Confirm tee departures by repeatable size or attack. Accept isolated motion and weak high-shape peaks"
+  },
+  {
+    "round": 6,
+    "trials": 181,
+    "best_trial": "p0109",
+    "trial_min": 0.969072,
+    "trial_worst": "golf/line",
+    "winner": "p0109",
+    "incumbent_min": 0.969072,
+    "improvement": true,
+    "reason": "new swing rescue rule via detail"
+  },
+  {
+    "round": 7,
+    "trials": 70,
+    "best_trial": "p0204",
+    "trial_min": 0.974093,
+    "trial_worst": "golf/line",
+    "winner": "p0204",
+    "incumbent_min": 0.974093,
+    "improvement": true,
+    "reason": "reject a false activation via clarity"
+  },
+  {
+    "round": 8,
+    "trials": 59,
+    "best_trial": "p0278",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0278",
+    "incumbent_min": 0.979167,
+    "improvement": true,
+    "reason": "reject a false activation via attack"
+  },
+  {
+    "round": 9,
+    "trials": 47,
+    "best_trial": "p0337",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0337",
+    "incumbent_min": 0.979167,
+    "improvement": true,
+    "reason": "reject a false activation via shape"
+  },
+  {
+    "round": 10,
+    "trials": 33,
+    "best_trial": "p0371",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0371",
+    "incumbent_min": 0.979167,
+    "improvement": true,
+    "reason": "change which timing wins"
+  },
+  {
+    "round": 11,
+    "trials": 28,
+    "best_trial": "p0401",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0401",
+    "incumbent_min": 0.979167,
+    "improvement": true,
+    "reason": "remove redundant feature"
+  },
+  {
+    "round": 12,
+    "trials": 29,
+    "best_trial": "p0429",
+    "trial_min": 0.979167,
+    "trial_worst": "golf/line",
+    "winner": "p0401",
+    "incumbent_min": 0.979167,
+    "improvement": false,
+    "reason": "change which timing wins"
+  }
+]

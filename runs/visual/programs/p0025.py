@@ -1,0 +1,16 @@
+"""Generated on development data by RangeLab. Do not edit a frozen run."""
+
+def decide(x):
+    if x['drop'] >= 8.0 and x['focus'] >= 0.01:
+        return 'tee'
+    if x['confirmed'] >= 1.0 and x['drop'] >= 4.0:
+        return 'tee'
+    if x['attack'] >= 8.0 and x['body_peak'] >= 0.1 and x['native'] >= 6.0:
+        return 'native'
+    if x['swing'] >= 0.28:
+        return 'swing'
+    if x['shape'] >= 0.74 and x['swing'] >= 0.12:
+        return 'swing'
+    if x['clarity'] >= 0.1 and x['swing'] >= 0.18:
+        return 'swing'
+    return None
